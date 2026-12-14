@@ -1,3 +1,5 @@
+/* Antikvar db schema generated from https://dbdiagram.io/d/antikvar-6b19c93138ba53cc974b4e85 
+*/
 CREATE TABLE `bk_book` (
   `id` integer UNIQUE PRIMARY KEY NOT NULL COMMENT 'generated',
   `author` varchar(256) NOT NULL,
